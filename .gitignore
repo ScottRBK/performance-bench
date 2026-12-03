@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & local secrets
+.env
+.env.*
+
+# Benchmark run outputs (keep local / out of version control)
+results/
+bench-results/
+*.bench.json
+*.bench.md
+
+# Editors & OS
+.DS_Store
+.vscode/
+.idea/
